@@ -251,7 +251,7 @@ function scrollTt(dir){
 }
 
 const events = [
-  {d:"22", m:"Nov", title:"New Zealand Migration 101: Study & Work Pathways Explained", partner:"RBS Intellect", note:"Minggu, 13.00 WIB · Online, Zoom", start:"2026-11-22T13:00:00+07:00", link:"https://bit.ly/iu_rbs", poster:"/images/webinar-rbs-intellect-nz.jpg"},
+  {d:"6", m:"Dec", title:"1 Year Master's + 1 Year Placement: Don't Just Study in the UK, Build Your Career There", partner:"University of Roehampton London", note:"Minggu, 20.00 WIB · Online, Zoom", start:"2026-12-06T20:00:00+07:00", link:"https://bit.ly/iu_roehampton", poster:"/images/webinar-roehampton-london.jpg"},
 ];
 
 /* ===== Event promo helpers (home poster card and urgency label) ===== */
@@ -427,12 +427,12 @@ const uwsVideos = [
   </div>`).join(''); }
 
 const pastEvents = [
+  {title:"New Zealand Migration 101: Study & Work Pathways Explained (RBS Intellect)", date:"Past · November 2026", src:"/images/webinar-rbs-intellect-nz.jpg"},
   {title:"Menembus Batas Migrasi Australia: Jadi Chef di Australia (King's School of Culinary Arts)", date:"Past · November 2026", src:"/images/webinar-kings-culinary.jpg"},
   {title:"Start Your Career as a Chef: Start in Singapore. Graduate with a UK Qualification. Go Global. (At-Sunrice GlobalChef Academy)", date:"Past · November 2026", src:"/images/webinar-at-sunrice.jpg"},
   {title:"Study Construction in New Zealand: Your Pathway to Green List Careers (Laurus Education NZ)", date:"Past · October 2026", src:"/images/webinar-laurus-nz.png"},
   {title:"Singapore, Your Door to APAC: Study. Network. Go Global. Last Chance 50% Scholarship (TMC Academy Singapore)", date:"Past · October 2026", src:"/images/webinar-tmc-singapore.png"},
   {title:"Move to Barcelona: Study in Spain. Connect with Europe. Build Your Global Career. (C3S Business School)", date:"Past · October 2026", src:"/images/webinar-c3s-barcelona.png"},
-  {title:"Your Pathway to Austria & Germany: Two Destinations, Two Language Options. English or German, You Choose! (German Educare)", date:"Past · October 2026", src:"/images/webinar-german-educare.jpg"},
 ];
 /* ===== Past Events — simple static list ===== */
 function renderPastEvents(){
