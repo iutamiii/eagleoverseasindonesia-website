@@ -63,6 +63,14 @@
   .svc-row-logo{flex:none;width:auto;height:90px}
   .svc-row:hover{transform:scale(1.01)}
 }
+.fin-card{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:0;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;max-width:1000px;margin:0 auto}
+.fin-text{padding:40px}
+.fin-text h2{margin:10px 0 12px}
+.fin-text p{color:var(--ink-soft);line-height:1.65;margin:0 0 22px;max-width:480px}
+.fin-partner{display:flex;align-items:center;gap:10px;margin-top:22px;font-size:13px;color:var(--ink-soft)}
+.fin-partner img{height:36px;width:36px;border-radius:50%}
+.fin-img{background:url(/wow/images/hero-keluarga-laptop.jpg) 30% center/cover no-repeat;min-height:260px}
+@media (max-width:760px){.fin-card{grid-template-columns:minmax(0,1fr)}.fin-img{order:-1;min-height:200px}.fin-text{padding:26px 22px}}
 </style>
 </head>
 <body>
@@ -152,6 +160,20 @@
         </div>
       </div>
       <p class="svc-note">Services and pricing are tailored to your plan after the consultation.</p>
+    </div>
+  </section>
+  <section class="block" style="background:var(--cream);">
+    <div class="container">
+      <div class="fin-card">
+        <div class="fin-text">
+          <div class="eyebrow">New Partnership</div>
+          <h2>Study Abroad Financial Planning</h2>
+          <p>Together with Whispers of Wealth, we help parents and students work out how much to prepare for studying abroad, from total costs and monthly savings to proof of funds for the visa.</p>
+          <a href="/wow/" class="btn btn-primary">Learn More</a>
+          <div class="fin-partner"><img src="/wow/images/wow-logo.jpg" alt="">In partnership with Whispers of Wealth</div>
+        </div>
+        <div class="fin-img" role="img" aria-label="Parent and child planning at a computer"></div>
+      </div>
     </div>
   </section>
   <section class="cta-band">
