@@ -83,7 +83,7 @@ section{padding:72px 0}
       <p class="lead">Banyak rencana ke luar negeri tertunda bukan karena kurang niat, tapi karena hitungannya belum jelas dari awal. Di sesi ini kita hitung bareng: berapa totalnya, berapa yang perlu ditabung tiap bulan, dan apa yang perlu diantisipasi.</p>
       <div class="acts">
         <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSfWcBTl73GVyZ_HREjL_wSy_HiVWuRSLviUZaVIGDGx3R905A/viewform" target="_blank" rel="noopener">Daftar Konsultasi</a>
-        <a class="btn ghost" href="#alur">Lihat alurnya</a>
+        <a class="btn ghost" href="#paket">Lihat paket</a>
       </div>
     </div>
     <div class="calc" id="sim">
@@ -195,6 +195,60 @@ section{padding:72px 0}
 </section>
 
 <style>
+.price{background:var(--soft)}
+.plans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:28px;max-width:960px}
+.plan{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:30px;display:flex;flex-direction:column}
+.plan.main{border:2px solid var(--navy)}
+.plan .badge{align-self:flex-start;background:var(--red);color:#fff;border-radius:999px;padding:4px 12px;font-size:13px;font-weight:600;margin-bottom:12px}
+.plan h3{font-size:22px;margin-bottom:6px}
+.plan .sub{color:var(--mute);font-size:15px;margin-bottom:16px}
+.plan .amt{font-size:clamp(30px,4vw,40px);font-weight:800;color:var(--navy);line-height:1;margin-bottom:18px}
+.plan .amt span{font-size:15px;font-weight:600;color:var(--mute)}
+.plan ul{margin:0 0 24px;padding-left:20px;color:var(--mute);flex:1}
+.plan li{margin-bottom:8px}
+.plan .btn{align-self:flex-start}
+.plan .up{font-size:14px;background:var(--soft);border-radius:10px;padding:10px 12px;margin:-8px 0 20px}
+.plan .btn.ghost{color:var(--navy)}
+@media(max-width:760px){.plans{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="price" id="paket">
+  <div class="wrap">
+    <h2>Pilih paket konsultasi</h2>
+    <p class="lead">Mulai dari cek kondisi keuangan, atau langsung susun rencana lengkap sampai berangkat.</p>
+    <div class="plans">
+      <div class="plan">
+        <h3><span translate="no">Financial Check-up</span></h3>
+        <p class="sub">Cek profil dan kesiapan dana kamu saat ini.</p>
+        <div class="amt">Rp600.000 <span>/ sesi</span></div>
+        <ul>
+          <li>Satu sesi konsultasi online</li>
+          <li>Cek profil keuangan dan dana yang sudah ada</li>
+          <li>Gambaran kekurangan dana dan target tabungan per bulan</li>
+          <li>Saran langkah awal yang perlu dilakukan</li>
+        </ul>
+        <p class="up">Mau lanjut ke <span translate="no">Roadmap</span>? Biaya <span translate="no">Check-up</span> dihitung, jadi cukup tambah Rp2.400.000.</p>
+        <a class="btn ghost" href="https://docs.google.com/forms/d/e/1FAIpQLSfWcBTl73GVyZ_HREjL_wSy_HiVWuRSLviUZaVIGDGx3R905A/viewform" target="_blank" rel="noopener">Pilih <span translate="no">Check-up</span></a>
+      </div>
+      <div class="plan main">
+        <span class="badge">Paling lengkap</span>
+        <h3><span translate="no">Financial Roadmap + Pendampingan</span></h3>
+        <p class="sub">Rencana dana lengkap, ditemani sampai siap berangkat.</p>
+        <div class="amt">Rp3.000.000</div>
+        <ul>
+          <li>Semua yang ada di <span translate="no">Financial Check-up</span></li>
+          <li><span translate="no">Roadmap</span> dana tertulis dari sekarang sampai hari berangkat</li>
+          <li>Strategi menghadapi kurs dan kenaikan biaya</li>
+          <li>Persiapan bukti dana untuk visa</li>
+          <li>Pilihan beasiswa dan pembiayaan kalau dana belum cukup</li>
+          <li>Pendampingan untuk memantau rencananya sampai siap berangkat</li>
+        </ul>
+        <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSfWcBTl73GVyZ_HREjL_wSy_HiVWuRSLviUZaVIGDGx3R905A/viewform" target="_blank" rel="noopener">Pilih <span translate="no">Roadmap</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
 .team{background:var(--soft)}
 .team .two .box{background:var(--card);border:1px solid var(--line)}
 .role{font-size:13px;font-weight:700;color:var(--red);margin-bottom:6px}
@@ -209,16 +263,16 @@ section{padding:72px 0}
     <p class="lead">Rencana keuangan yang bagus harus nyambung dengan pilihan negara dan kampus yang realistis. Karena itu konsultasi ini kami pegang berdua.</p>
     <div class="two">
       <div class="box">
-        <div class="role">Whispers of Wealth</div>
+        <div class="role"><span translate="no">Whispers of Wealth</span></div>
         <h3>Perencanaan keuangan</h3>
         <p style="color:var(--mute)">Menghitung kebutuhan dana, menyusun target tabungan, dan membantu memetakan risiko keuangan di setiap tahap, mulai dari persiapan sampai sudah di luar negeri.</p>
-        <div class="person"><img class="av" src="images/wow-logo.jpg" alt=""><div><b>Tim Whispers of Wealth</b><span>Financial planning untuk pendidikan</span></div></div>
+        <div class="person"><img class="av" src="images/wow-logo.jpg" alt=""><div><b>Tim <span translate="no">Whispers of Wealth</span></b><span>Financial planning untuk pendidikan</span></div></div>
       </div>
       <div class="box">
-        <div class="role">Eagle Overseas</div>
+        <div class="role"><span translate="no">Eagle Overseas</span></div>
         <h3>Negara, kampus dan visa</h3>
         <p style="color:var(--mute)">Memberi gambaran biaya riil per negara dan kampus, info beasiswa, sampai pendampingan pendaftaran dan visa kalau kamu memutuskan lanjut.</p>
-        <div class="person"><img class="av" src="images/iutami.jpg" alt="iutami"><div><b>iutami</b><span>Global Career Strategist &amp; Study Abroad Advisor, Eagle Overseas</span></div></div>
+        <div class="person"><img class="av" src="images/iutami.jpg" alt="iutami"><div><b><span translate="no">iutami</span></b><span>Global Career Strategist &amp; Study Abroad Advisor, <span translate="no">Eagle Overseas</span></span></div></div>
       </div>
     </div>
   </div>
@@ -240,7 +294,7 @@ section{padding:72px 0}
       <div class="step"><h3>Isi form singkat</h3><p>Cukup beberapa menit. Data ini membantu kami menyiapkan sesi sesuai kondisi kamu.</p></div>
       <div class="step"><h3>Kami hubungi lewat WhatsApp</h3><p>Tim kami mengonfirmasi detail sesi dan mengatur jadwal yang pas.</p></div>
       <div class="step"><h3>Sesi konsultasi online</h3><p>Kita bahas angka dan rencananya satu per satu, kamu bebas bertanya.</p></div>
-      <div class="step"><h3>Pegang rencananya</h3><p>Kamu dapat ringkasan rencana dana, dan bisa lanjut ke pemilihan kampus bersama Eagle Overseas.</p></div>
+      <div class="step"><h3>Pegang rencananya</h3><p>Kamu dapat ringkasan rencana dana, dan bisa lanjut ke pemilihan kampus bersama <span translate="no">Eagle Overseas</span>.</p></div>
     </div>
   </div>
 </section>
@@ -258,10 +312,10 @@ details p{color:var(--mute);padding-bottom:18px;margin:0}
 <section class="faq">
   <div class="wrap">
     <h2>Pertanyaan yang sering masuk</h2>
-    <details><summary>Berapa biaya konsultasinya?</summary><p>Info biaya dan jadwal sesi kami kirim lewat WhatsApp setelah form kamu masuk.</p></details>
+    <details><summary>Berapa biaya konsultasinya?</summary><p><span translate="no">Financial Check-up</span> Rp600.000 per sesi, dan Financial <span translate="no">Roadmap</span> dengan pendampingan Rp3.000.000. Kalau sudah ambil <span translate="no">Check-up</span> lalu mau lanjut ke <span translate="no">Roadmap</span>, cukup tambah Rp2.400.000. Detail pembayaran dan jadwal kami kirim lewat WhatsApp setelah form kamu masuk.</p></details>
     <details><summary>Apakah di sesi ini ada penawaran produk investasi?</summary><p>Tidak. Sesi ini fokus ke perhitungan kebutuhan dana dan cara menyiapkannya, bukan jualan produk.</p></details>
     <details><summary>Sesinya pakai bahasa apa?</summary><p>Bahasa sesi kami konfirmasi saat mengatur jadwal, menyesuaikan dengan yang nyaman untuk kamu.</p></details>
-    <details><summary>Data saya aman?</summary><p>Data hanya dipakai oleh Eagle Overseas dan Whispers of Wealth untuk keperluan konsultasi ini.</p></details>
+    <details><summary>Data saya aman?</summary><p>Data hanya dipakai oleh <span translate="no">Eagle Overseas</span> dan <span translate="no">Whispers of Wealth</span> untuk keperluan konsultasi ini.</p></details>
     <details><summary>Anak saya masih kecil, apa tidak terlalu cepat?</summary><p>Justru makin awal makin ringan. Waktu menabung lebih panjang, jadi target per bulannya lebih kecil.</p></details>
     <details><summary>Kalau setelah dihitung ternyata dananya belum cukup?</summary><p>Itu yang kita cari jalan keluarnya bareng. Bisa dengan menyesuaikan negara atau kampus, mencari beasiswa, atau mengatur ulang waktu berangkat.</p></details>
   </div>
@@ -290,9 +344,9 @@ footer .disc{border-top:1px solid #ffffff22;margin-top:28px;padding-top:18px;fon
 <footer>
   <div class="wrap">
     <div class="cols">
-      <div><b>Eagle Overseas Indonesia</b>Konsultan studi luar negeri<br><a href="https://eagleoverseasindonesia.com">eagleoverseasindonesia.com</a></div>
-      <div><b>Kontak</b>WhatsApp: +62 823-9250-8490<br>Email: iutami@eagleoverseasindonesia.com<br>Instagram: @eagleoverseas24</div>
-      <div><b>Whispers of Wealth</b>Financial whispers for life's important moments<br><a href="https://whispersofwealth.in">whispersofwealth.in</a></div>
+      <div><b><span translate="no">Eagle Overseas Indonesia</span></b>Konsultan studi luar negeri<br><a href="https://eagleoverseasindonesia.com">eagleoverseasindonesia.com</a></div>
+      <div><b>Kontak</b>WhatsApp: +62 823-9250-8490<br>Email: <span translate="no">iutami</span>@eagleoverseasindonesia.com<br>Instagram: @eagleoverseas24</div>
+      <div><b><span translate="no">Whispers of Wealth</span></b>Financial whispers for life's important moments<br><a href="https://whispersofwealth.in">whispersofwealth.in</a></div>
     </div>
     <p class="disc">Konsultasi ini bersifat edukasi dan perencanaan keuangan, bukan rekomendasi untuk membeli produk investasi tertentu. Simulasi di halaman ini hanya gambaran kasar.</p>
   </div>
