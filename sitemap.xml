@@ -30,4 +30,9 @@
   <url><loc>https://eagleoverseasindonesia.com/insights/new-zealand-karier-salah-arah/</loc></url>
   <url><loc>https://eagleoverseasindonesia.com/insights/singapore-magang-s-pass/</loc></url>
   <url><loc>https://eagleoverseasindonesia.com/insights/road-map-culinary-australia/</loc></url>
+  <url>
+    <loc>https://eagleoverseasindonesia.com/english-course/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
