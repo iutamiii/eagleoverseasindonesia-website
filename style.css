@@ -667,6 +667,8 @@
   .svc-tile img{width:48px;height:48px;object-fit:contain;margin-bottom:6px;}
   .svc-tile b{font-size:16.5px;color:var(--navy);}
   .svc-tile p{font-size:14px;color:var(--ink-soft);line-height:1.6;}
+  a.svc-tile.svc-link{text-decoration:none;color:inherit;}
+  .svc-more{margin-top:auto;padding-top:6px;font-size:14px;font-weight:700;color:var(--red);}
   .svc-note{margin-top:30px;font-size:14px;color:var(--ink-soft);text-align:center;font-style:italic;}
   @media (max-width:860px){ .svc-steps,.svc-grid{grid-template-columns:1fr;} }
 
